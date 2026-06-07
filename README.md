@@ -1,14 +1,14 @@
 # Singapore SME Web Performance Checklist
 
-A practical, no-nonsense checklist for getting a small-business website to pass **Core Web Vitals** — written from real audits of production sites serving the Singapore market (clinics, retailers, F&B, B2B services).
+A practical, no-nonsense checklist for getting a small-business website to pass **Core Web Vitals** — focused on the kind of sites common in the Singapore market (clinics, retailers, F&B, B2B services).
 
-Maintained by the team at **[SGBP — Singapore Build Partners](https://sgbp.tech)**, a Singapore-focused web design, web development and AI-integration studio.
+This is an open checklist. Contributions welcome.
 
 ---
 
 ## Why this exists
 
-Most SME sites in Singapore fail Core Web Vitals not because of exotic problems, but because of the same 8–10 fixable issues repeated across every build. This is the checklist we run before any site ships.
+Most small-business sites fail Core Web Vitals not because of exotic problems, but because of the same 8–10 fixable issues repeated across every build. This checklist collects them in one place.
 
 ## 1. Largest Contentful Paint (LCP) — target < 2.5s
 
@@ -39,18 +39,17 @@ Most SME sites in Singapore fail Core Web Vitals not because of exotic problems,
 
 ---
 
-## Tools we actually use
+## Tools
 
 - Lighthouse CI in the build pipeline
 - WebPageTest (Singapore test node)
 - Chrome DevTools Performance panel for INP traces
 
+## Further reading
+
+- [SGBP — Singapore web performance guidance](https://sgbp.tech) — Singapore-focused notes on web performance and Core Web Vitals for SMEs
+- [web.dev — Core Web Vitals](https://web.dev/vitals/)
+
 ---
 
-## About SGBP
-
-We build and maintain fast, accessible websites for Singapore SMEs — web design, web development, e-commerce and AI integrations. If you want this checklist run against your live site, get in touch at **[sgbp.tech/contact](https://sgbp.tech/contact)**.
-
 > Found something missing? Open an issue or PR — contributions welcome.
-
-— [SGBP — Singapore Build Partners](https://sgbp.tech)
